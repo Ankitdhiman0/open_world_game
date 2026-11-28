@@ -1,0 +1,6 @@
+{
+  "name": "Voxel Skies: Pixel Archipelago",
+  "description": "A pixel-art 3D open-world island archipelago with interactive NPCs, player-only ground vehicles, a high-speed Skyhawk jet with cockpit view and barrel rolls, a central lake, and destructible hidden resource chests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
